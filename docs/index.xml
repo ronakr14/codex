@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>The Codex</title>
+      <link>https://localhost:8080</link>
+      <description>Last 10 notes on The Codex</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>The Codex</title>
+    <link>https://localhost:8080/</link>
+    <guid>https://localhost:8080/</guid>
+    <description><![CDATA[ Personal engineering handbook - data engineering, software engineering, AI, databases and architecture notes, plus reference material, interview prep, projects and a daily briefing feed. ]]></description>
+    <pubDate>Mon, 21 Dec 2026 11:27:58 GMT</pubDate>
+  </item><item>
+    <title>Tag Index</title>
+    <link>https://localhost:8080/tags/</link>
+    <guid>https://localhost:8080/tags/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 21 Dec 2026 11:28:04 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>

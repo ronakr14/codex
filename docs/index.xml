@@ -10,13 +10,61 @@
     <link>https://localhost:8080/</link>
     <guid>https://localhost:8080/</guid>
     <description><![CDATA[ Personal engineering handbook - data engineering, software engineering, AI, databases and architecture notes, plus reference material, interview prep, projects and a daily briefing feed. ]]></description>
-    <pubDate>Tue, 22 Dec 2026 09:02:20 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 16:24:51 GMT</pubDate>
   </item><item>
-    <title>Tag Index</title>
-    <link>https://localhost:8080/tags/</link>
-    <guid>https://localhost:8080/tags/</guid>
+    <title>Standards &amp; Protocols</title>
+    <link>https://localhost:8080/10-reference/ai/standards--and--protocols/</link>
+    <guid>https://localhost:8080/10-reference/ai/standards--and--protocols/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 09:02:26 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 16:24:51 GMT</pubDate>
+  </item><item>
+    <title>Self-Authored How-Tos</title>
+    <link>https://localhost:8080/10-reference/ai/self-authored-how-tos/</link>
+    <guid>https://localhost:8080/10-reference/ai/self-authored-how-tos/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Tue, 22 Dec 2026 16:24:51 GMT</pubDate>
+  </item><item>
+    <title>Local &amp; Distributed Inference</title>
+    <link>https://localhost:8080/10-reference/ai/local--and--distributed-inference/</link>
+    <guid>https://localhost:8080/10-reference/ai/local--and--distributed-inference/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Tue, 22 Dec 2026 16:24:51 GMT</pubDate>
+  </item><item>
+    <title>LLM Gateways &amp; Routing</title>
+    <link>https://localhost:8080/10-reference/ai/llm-gateways--and--routing/</link>
+    <guid>https://localhost:8080/10-reference/ai/llm-gateways--and--routing/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Tue, 22 Dec 2026 16:24:51 GMT</pubDate>
+  </item><item>
+    <title>Data, RAG &amp; Vector Search</title>
+    <link>https://localhost:8080/10-reference/ai/data,-rag--and--vector-search/</link>
+    <guid>https://localhost:8080/10-reference/ai/data,-rag--and--vector-search/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Tue, 22 Dec 2026 16:24:51 GMT</pubDate>
+  </item><item>
+    <title>Browser Automation</title>
+    <link>https://localhost:8080/10-reference/ai/browser-automation/</link>
+    <guid>https://localhost:8080/10-reference/ai/browser-automation/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Tue, 22 Dec 2026 16:24:51 GMT</pubDate>
+  </item><item>
+    <title>Assistants, Terminal &amp; Apps</title>
+    <link>https://localhost:8080/10-reference/ai/assistants,-terminal--and--apps/</link>
+    <guid>https://localhost:8080/10-reference/ai/assistants,-terminal--and--apps/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Tue, 22 Dec 2026 16:24:51 GMT</pubDate>
+  </item><item>
+    <title>Agentic Decision Systems</title>
+    <link>https://localhost:8080/10-reference/ai/agentic-decision-systems/</link>
+    <guid>https://localhost:8080/10-reference/ai/agentic-decision-systems/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Tue, 22 Dec 2026 16:24:51 GMT</pubDate>
+  </item><item>
+    <title>Agent Memory &amp; Observability</title>
+    <link>https://localhost:8080/10-reference/ai/agent-memory--and--observability/</link>
+    <guid>https://localhost:8080/10-reference/ai/agent-memory--and--observability/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Tue, 22 Dec 2026 16:24:51 GMT</pubDate>
   </item>
     </channel>
   </rss>

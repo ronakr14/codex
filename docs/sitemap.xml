@@ -1,217 +1,304 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
     <loc>https://localhost:8080/10-reference/9drive---architecture-review</loc>
-    <lastmod>2026-12-22T16:21:52.195Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/ai-security--and--interpretability/defending-code-reference-harness</loc>
-    <lastmod>2026-12-22T08:54:14.405Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/ai-security--and--interpretability/obliteratus</loc>
-    <lastmod>2026-12-22T08:54:26.899Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/ai-security--and--interpretability/skillspector</loc>
-    <lastmod>2026-12-22T08:54:36.216Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/ai-security--and--interpretability/</loc>
-    <lastmod>2026-12-22T16:24:51.125Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.575Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/ai-assisted-development--and--code-intelligence/claude-context</loc>
-    <lastmod>2026-12-22T08:51:49.796Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/ai-assisted-development--and--code-intelligence/database-skills</loc>
-    <lastmod>2026-12-22T08:51:59.658Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/ai-assisted-development--and--code-intelligence/gortex</loc>
-    <lastmod>2026-12-22T08:52:06.485Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/ai-assisted-development--and--code-intelligence/openspec</loc>
-    <lastmod>2026-12-22T08:52:14.702Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/ai-assisted-development--and--code-intelligence/ornith</loc>
-    <lastmod>2026-12-22T08:52:20.392Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/ai-assisted-development--and--code-intelligence/paul</loc>
-    <lastmod>2026-12-22T08:52:27.642Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/ai-assisted-development--and--code-intelligence/repowise</loc>
-    <lastmod>2026-12-22T08:52:35.748Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/ai-assisted-development--and--code-intelligence/</loc>
-    <lastmod>2026-12-22T16:24:51.126Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.576Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-frameworks--and--runtime/agenthatch</loc>
-    <lastmod>2026-12-22T08:49:28.288Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-frameworks--and--runtime/agentrq</loc>
-    <lastmod>2026-12-22T08:49:39.652Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-frameworks--and--runtime/gstack</loc>
-    <lastmod>2026-12-22T08:49:47.098Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-frameworks--and--runtime/homebutler</loc>
-    <lastmod>2026-12-22T08:49:55.285Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-frameworks--and--runtime/nanobot</loc>
-    <lastmod>2026-12-22T08:50:04.890Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-frameworks--and--runtime/omnigent</loc>
-    <lastmod>2026-12-22T08:50:14.138Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-frameworks--and--runtime/openharness</loc>
-    <lastmod>2026-12-22T08:50:20.927Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-frameworks--and--runtime/opensandbox</loc>
-    <lastmod>2026-12-22T08:50:29.049Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-frameworks--and--runtime/paseo</loc>
-    <lastmod>2026-12-22T08:50:35.174Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-frameworks--and--runtime/</loc>
-    <lastmod>2026-12-22T16:24:51.127Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.579Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-memory--and--observability/gbrain</loc>
-    <lastmod>2026-12-22T08:50:47.825Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-memory--and--observability/hierarchal-agent-loop-optimizer</loc>
-    <lastmod>2026-12-22T08:51:16.717Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-memory--and--observability/openchronicle</loc>
-    <lastmod>2026-12-22T08:50:56.066Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agent-memory--and--observability/</loc>
-    <lastmod>2026-12-22T16:24:51.128Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.580Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agentic-decision-systems/atlas</loc>
-    <lastmod>2026-12-22T08:51:29.922Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agentic-decision-systems/autohedge</loc>
-    <lastmod>2026-12-22T08:51:38.037Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/agentic-decision-systems/</loc>
-    <lastmod>2026-12-22T16:24:51.131Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.582Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/assistants,-terminal--and--apps/archon</loc>
-    <lastmod>2026-12-22T08:55:40.121Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/assistants,-terminal--and--apps/cryptee</loc>
-    <lastmod>2026-12-22T08:55:45.940Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/assistants,-terminal--and--apps/euria</loc>
-    <lastmod>2026-12-22T08:55:51.406Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/assistants,-terminal--and--apps/finceptterminal</loc>
-    <lastmod>2026-12-22T08:56:00.698Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/assistants,-terminal--and--apps/himalaya</loc>
-    <lastmod>2026-12-22T08:56:07.232Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/assistants,-terminal--and--apps/kami-ai-document-generation-platform</loc>
-    <lastmod>2026-12-22T08:56:20.548Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/assistants,-terminal--and--apps/mirothinker</loc>
-    <lastmod>2026-12-22T08:56:29.463Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/assistants,-terminal--and--apps/supertonic</loc>
-    <lastmod>2026-12-22T08:56:35.629Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/assistants,-terminal--and--apps/</loc>
-    <lastmod>2026-12-22T16:24:51.132Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.584Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/browser-automation/cloakbrowser</loc>
-    <lastmod>2026-12-22T08:54:48.533Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/browser-automation/obscura</loc>
-    <lastmod>2026-12-22T08:54:56.582Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/browser-automation/</loc>
-    <lastmod>2026-12-22T16:24:51.134Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.586Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/data,-rag--and--vector-search/bigset</loc>
-    <lastmod>2026-12-22T08:52:46.369Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/data,-rag--and--vector-search/faiss</loc>
-    <lastmod>2026-12-22T08:52:52.844Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/data,-rag--and--vector-search/onyx</loc>
-    <lastmod>2026-12-22T08:52:59.288Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/data,-rag--and--vector-search/turbovec</loc>
-    <lastmod>2026-12-22T08:53:05.895Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/data,-rag--and--vector-search/</loc>
-    <lastmod>2026-12-22T16:24:51.135Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.587Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/llm-gateways--and--routing/9router</loc>
-    <lastmod>2026-12-22T08:47:53.160Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/llm-gateways--and--routing/bitrouter</loc>
-    <lastmod>2026-12-22T08:48:01.453Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/llm-gateways--and--routing/claude-code-router</loc>
-    <lastmod>2026-12-22T08:48:34.986Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/llm-gateways--and--routing/omniroute</loc>
-    <lastmod>2026-12-22T08:48:59.280Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/llm-gateways--and--routing/portkey</loc>
-    <lastmod>2026-12-22T08:49:07.798Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/llm-gateways--and--routing/</loc>
-    <lastmod>2026-12-22T16:24:51.137Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.591Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/local--and--distributed-inference/crowdllama</loc>
-    <lastmod>2026-12-22T08:53:16.444Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/local--and--distributed-inference/distributed-llama</loc>
-    <lastmod>2026-12-22T08:53:24.937Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/local--and--distributed-inference/hugging-face-accelerator</loc>
-    <lastmod>2026-12-22T08:53:43.073Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/local--and--distributed-inference/locally-uncensored</loc>
-    <lastmod>2026-12-22T08:53:52.395Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/local--and--distributed-inference/ogam</loc>
-    <lastmod>2026-12-22T08:53:58.708Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/local--and--distributed-inference/</loc>
-    <lastmod>2026-12-22T16:24:51.138Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.592Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/self-authored-how-tos/ollama-secure-session-code</loc>
-    <lastmod>2026-12-22T08:56:50.203Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/self-authored-how-tos/</loc>
-    <lastmod>2026-12-22T16:24:51.139Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.594Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/standards--and--protocols/agentic-resource-discovery</loc>
-    <lastmod>2026-12-22T08:55:16.879Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/standards--and--protocols/token-optimizer-mcp</loc>
-    <lastmod>2026-12-22T08:55:28.895Z</lastmod>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/standards--and--protocols/</loc>
-    <lastmod>2026-12-22T16:24:51.140Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.596Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/ai/</loc>
-    <lastmod>2026-12-22T16:24:51.124Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.573Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/10-reference/</loc>
-    <lastmod>2026-12-22T16:24:51.122Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.572Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/20-knowledge/architecture-patterns/direct-streaming-uploads</loc>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/20-knowledge/architecture-patterns/policy-based-storage-routing</loc>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/20-knowledge/architecture-patterns/storage-gateway-pattern</loc>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/20-knowledge/architecture-patterns/</loc>
+    <lastmod>2026-12-22T16:27:29.598Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/20-knowledge/distributed-systems/eventual-consistency</loc>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/20-knowledge/distributed-systems/metadata-synchronization</loc>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/20-knowledge/distributed-systems/</loc>
+    <lastmod>2026-12-22T16:27:29.599Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/20-knowledge/fundamentals/multi-provider-storage-federation</loc>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/20-knowledge/fundamentals/storage-abstraction</loc>
+    <lastmod>2026-12-22T16:24:49.000Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/20-knowledge/fundamentals/</loc>
+    <lastmod>2026-12-22T16:27:29.601Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/20-knowledge/</loc>
+    <lastmod>2026-12-22T16:27:29.597Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/</loc>
-    <lastmod>2026-12-22T16:24:51.144Z</lastmod>
+    <lastmod>2026-12-22T16:27:29.623Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/tags/storage-gateway</loc>
-    <lastmod>2026-12-22T16:25:10.592Z</lastmod>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/tags/architecture-review</loc>
-    <lastmod>2026-12-22T16:25:10.592Z</lastmod>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/tags/github-project</loc>
-    <lastmod>2026-12-22T16:25:10.592Z</lastmod>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/tags/ai-generated</loc>
-    <lastmod>2026-12-22T16:25:10.592Z</lastmod>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/streaming</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/uploads</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/performance</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/backend-engineering</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/storage-routing</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/placement-policy</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/architecture</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/architecture-pattern</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/platform-engineering</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/eventual-consistency</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/distributed-systems</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/metadata</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/synchronization</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/storage-federation</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/multi-cloud</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/storage-abstraction</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/adapter-pattern</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
+  </url><url>
+    <loc>https://localhost:8080/tags/software-design</loc>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
   </url><url>
     <loc>https://localhost:8080/tags/</loc>
-    <lastmod>2026-12-22T16:25:10.592Z</lastmod>
+    <lastmod>2026-12-22T16:27:36.555Z</lastmod>
   </url></urlset>

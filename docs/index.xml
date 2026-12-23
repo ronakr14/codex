@@ -2,69 +2,69 @@
 <rss version="2.0">
     <channel>
       <title>The Codex</title>
-      <link>https://localhost:8080</link>
+      <link>https://ronakr14.github.io/codex</link>
       <description>Last 10 notes on The Codex</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
     <title>The Codex</title>
-    <link>https://localhost:8080/</link>
-    <guid>https://localhost:8080/</guid>
+    <link>https://ronakr14.github.io/codex/</link>
+    <guid>https://ronakr14.github.io/codex/</guid>
     <description><![CDATA[ Personal engineering handbook - data engineering, software engineering, AI, databases and architecture notes, plus reference material, interview prep, projects and a daily briefing feed. ]]></description>
-    <pubDate>Tue, 22 Dec 2026 16:27:29 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 06:02:10 GMT</pubDate>
   </item><item>
     <title>Fundamentals</title>
-    <link>https://localhost:8080/20-knowledge/fundamentals/</link>
-    <guid>https://localhost:8080/20-knowledge/fundamentals/</guid>
+    <link>https://ronakr14.github.io/codex/20-knowledge/fundamentals/</link>
+    <guid>https://ronakr14.github.io/codex/20-knowledge/fundamentals/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 16:27:29 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 06:02:10 GMT</pubDate>
   </item><item>
     <title>Distributed-Systems</title>
-    <link>https://localhost:8080/20-knowledge/distributed-systems/</link>
-    <guid>https://localhost:8080/20-knowledge/distributed-systems/</guid>
+    <link>https://ronakr14.github.io/codex/20-knowledge/distributed-systems/</link>
+    <guid>https://ronakr14.github.io/codex/20-knowledge/distributed-systems/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 16:27:29 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 06:02:10 GMT</pubDate>
   </item><item>
     <title>Architecture-Patterns</title>
-    <link>https://localhost:8080/20-knowledge/architecture-patterns/</link>
-    <guid>https://localhost:8080/20-knowledge/architecture-patterns/</guid>
+    <link>https://ronakr14.github.io/codex/20-knowledge/architecture-patterns/</link>
+    <guid>https://ronakr14.github.io/codex/20-knowledge/architecture-patterns/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 16:27:29 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 06:02:10 GMT</pubDate>
   </item><item>
     <title>Knowledge</title>
-    <link>https://localhost:8080/20-knowledge/</link>
-    <guid>https://localhost:8080/20-knowledge/</guid>
+    <link>https://ronakr14.github.io/codex/20-knowledge/</link>
+    <guid>https://ronakr14.github.io/codex/20-knowledge/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 16:27:29 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 06:02:10 GMT</pubDate>
   </item><item>
     <title>Standards &amp; Protocols</title>
-    <link>https://localhost:8080/10-reference/ai/standards--and--protocols/</link>
-    <guid>https://localhost:8080/10-reference/ai/standards--and--protocols/</guid>
+    <link>https://ronakr14.github.io/codex/10-reference/ai/standards--and--protocols/</link>
+    <guid>https://ronakr14.github.io/codex/10-reference/ai/standards--and--protocols/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 16:27:29 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 06:02:10 GMT</pubDate>
   </item><item>
     <title>Self-Authored How-Tos</title>
-    <link>https://localhost:8080/10-reference/ai/self-authored-how-tos/</link>
-    <guid>https://localhost:8080/10-reference/ai/self-authored-how-tos/</guid>
+    <link>https://ronakr14.github.io/codex/10-reference/ai/self-authored-how-tos/</link>
+    <guid>https://ronakr14.github.io/codex/10-reference/ai/self-authored-how-tos/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 16:27:29 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 06:02:10 GMT</pubDate>
   </item><item>
     <title>Local &amp; Distributed Inference</title>
-    <link>https://localhost:8080/10-reference/ai/local--and--distributed-inference/</link>
-    <guid>https://localhost:8080/10-reference/ai/local--and--distributed-inference/</guid>
+    <link>https://ronakr14.github.io/codex/10-reference/ai/local--and--distributed-inference/</link>
+    <guid>https://ronakr14.github.io/codex/10-reference/ai/local--and--distributed-inference/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 16:27:29 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 06:02:10 GMT</pubDate>
   </item><item>
     <title>LLM Gateways &amp; Routing</title>
-    <link>https://localhost:8080/10-reference/ai/llm-gateways--and--routing/</link>
-    <guid>https://localhost:8080/10-reference/ai/llm-gateways--and--routing/</guid>
+    <link>https://ronakr14.github.io/codex/10-reference/ai/llm-gateways--and--routing/</link>
+    <guid>https://ronakr14.github.io/codex/10-reference/ai/llm-gateways--and--routing/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 16:27:29 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 06:02:10 GMT</pubDate>
   </item><item>
     <title>Data, RAG &amp; Vector Search</title>
-    <link>https://localhost:8080/10-reference/ai/data,-rag--and--vector-search/</link>
-    <guid>https://localhost:8080/10-reference/ai/data,-rag--and--vector-search/</guid>
+    <link>https://ronakr14.github.io/codex/10-reference/ai/data,-rag--and--vector-search/</link>
+    <guid>https://ronakr14.github.io/codex/10-reference/ai/data,-rag--and--vector-search/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 16:27:29 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 06:02:10 GMT</pubDate>
   </item>
     </channel>
   </rss>
